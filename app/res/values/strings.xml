@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Free My TV Custom</string>
+    <string name="remote_key_service">Lets the app buttons on the remote (Netflix, YouTube, Prime Video, TCL Channel) open the apps you picked in Free My TV, from any app. On Fire TV it also sees which app is in front, to bring Free My TV back when you press Home. It only reads those buttons and the app\'s name: nothing on the screen.</string>
+    <string name="retro_exit_service">Exit do RetroArch</string>
+    <string name="retro_exit_description">Encaminha a tecla Exit do controle da TV para sair de um jogo do RetroArch. Usa o nome do app em primeiro plano para limitar o atalho ao jogo.</string>
+</resources>
